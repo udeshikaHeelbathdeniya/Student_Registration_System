@@ -1,0 +1,117 @@
+.student-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.meta-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.meta-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.meta-value {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.badge-approved {
+    background: #dcfce7;
+    color: #166534;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.badge-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.badge-pending {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.dashboard-container .student-table th,
+.dashboard-container .student-table td {
+    text-align: left;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.dashboard-container .student-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* Vertical colored summary table */
+.dashboard-container .vertical-card-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.dashboard-container .vertical-card-table th.v-col-label {
+    width: 34%;
+    background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+    color: #f8fafc;
+    font-weight: 700;
+    text-align: left;
+    padding: 13px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.dashboard-container .vertical-card-table td.v-col-value {
+    background: #ffffff;
+    color: #0f172a;
+    text-align: left;
+    padding: 13px 18px;
+    border-bottom: 1px solid #e2e8f0;
+    font-weight: 500;
+}
+
+.dashboard-container .vertical-card-table tr:nth-child(even) td.v-col-value {
+    background: #eff6ff;
+}
+
+.dashboard-container .vertical-card-table tr:last-child th.v-col-label,
+.dashboard-container .vertical-card-table tr:last-child td.v-col-value {
+    border-bottom: none;
+}
+
+.dashboard-container .vertical-card-table tr.v-highlight-row th.v-col-label {
+    background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+}
+
+.dashboard-container .vertical-card-table tr.v-highlight-row td.v-col-value {
+    background: #ecfdf5;
+    font-weight: 600;
+}
